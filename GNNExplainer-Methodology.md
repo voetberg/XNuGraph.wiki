@@ -12,7 +12,7 @@
 - Take the top quartile of nodes as defined by the importance, completely mask everything else (remove them from the network)
 - Optimize based on the output from the network after being applied 
 
-## Current open questions 
+# Current open questions 
 - How do we avoid using redundant edges
 - How do we apply this across the network 
 - How do we properly mask the nodes of the graph (or, how do we graph the network?) 
