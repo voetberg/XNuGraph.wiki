@@ -7,7 +7,7 @@
 - Apply the sigmoid operation of a given mask to the node feature, use as input to the network to evaluate the mask (multiply the two)
 - Assess only the nodes specifically pointed to by node index. 
 
-> Note: The paper suggests doing a marginalization process that is not included in the source code from pyg. This can be added in. 
+> Note: The paper suggests doing a marginalization process that is not included in the source code from pyg. [This can be added in. Note this particular line](https://github.com/RexYing/gnn-model-explainer/blob/bc984829f4f4829e93c760e9bbdc8e73f96e2cc1/explainer/explain.py#L694)
 
 ## Edge masking process 
 - Take the top quartile of nodes as defined by the importance, completely mask everything else (remove them from the network)
