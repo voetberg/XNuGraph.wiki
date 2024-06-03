@@ -9,4 +9,8 @@
 
 ## Progress 
 
+* Probes can be trained for all parts of the network but the last message passing step (There is some sort of computational difficulty with it, and I'm not sure why.) 
+
 # Open Questions 
+
+* How much does the decomposition technique influence how latent space representations look? There are too many points with too many dimensions to do any latent space clustering with the whole thing, so how much does this impact the results? 
